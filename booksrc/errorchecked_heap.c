@@ -17,7 +17,7 @@ int main(int argc, char *argv[]) {
    printf("\t[+] allocating %d bytes of memory on the heap for char_ptr\n", mem_size);
    char_ptr = (char *) errorchecked_malloc(mem_size); // allocating heap memory
 
-   strcpy(char_ptr, "This is memory is located on the heap.");
+   strcpy(char_ptr, "This memory is located on the heap.");
    printf("char_ptr (%p) --> '%s'\n", char_ptr, char_ptr);
 
    printf("\t[+] allocating 12 bytes of memory on the heap for int_ptr\n");
